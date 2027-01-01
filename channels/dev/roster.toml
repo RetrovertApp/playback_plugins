@@ -5,6 +5,7 @@ plugins = [
     "asap",
     "audio_stream",
     "cpsycle",
+    "ember",
     "eupmini",
     "fmplayer",
     "furnace",

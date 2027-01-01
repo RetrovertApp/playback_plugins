@@ -85,3 +85,6 @@
 [submodule "plugins/pretracker"]
 	path = plugins/pretracker
 	url = https://github.com/retrovertapp/playback-pretracker.git
+[submodule "plugins/ember"]
+	path = plugins/ember
+	url = https://github.com/retrovertapp/playback-ember.git
